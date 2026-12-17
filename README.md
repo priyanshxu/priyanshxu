@@ -3,9 +3,9 @@
 
 ## About Me
 
-I'm an engineering student with a passion for coding and technology. I love to explore new technologies, build interesting projects, and collaborate with others to solve challenging problems.
+I'm an engineer with a passion for coding and technology. I love to explore new technologies, build interesting projects, and collaborate with others to solve challenging problems.
 
-- 🌱 I’m currently pursuing my engineering degree.
+- 🌱 I’m currently working as a Software Engineer at Capgemini.
 - 💻 I enjoy coding and working on various software development projects.
 - 🎯 My goal is to continuously improve my skills and contribute to the tech community.
 
@@ -17,6 +17,7 @@ Here are some of the technologies and tools I work with:
 - **Web Development**: HTML, CSS, React, Node.js, Nest.js
 - **Database**: MySQL, MongoDB, Snowflake 
 - **Tools**: Git, Docker, VS Code, Postman
+- **Add**: SAP ABAP, SAP ABAP HANA
 
 ## Projects
 
